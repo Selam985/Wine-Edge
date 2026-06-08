@@ -1,23 +1,13 @@
-Wine-Edge is a performance-oriented, up-to-date version built on pure Wine. It's a hobby project.
+Wine Edge is a performance-oriented Wine fork, a hobby project.
 
-Added features:
+What's the point of this version?
 
-Base: Vanilla Wine
+As the name suggests, Wine-Edge is a version that constantly uses the latest technologies (Wine base, patches, components like DXVK, etc.).
 
-Patches: wine-staging
+It comes with bug fixes in advance so the user doesn't have to deal with them. It constantly uses the latest Wine base.
 
-Added features:
+What's the difference from other Wine builds?
 
-DXVK 2.7.1 (compiled with git version)
+While not a huge difference, Wine uses Clang and some optimization flags (-03 -march=x86-64-v2 -mllvm -polly) during compilation and uses Mold as a linker.
 
-VKD3D-Proton 3.0.1 (compiled with git version)
-
-D7VK (I didn't compile this, I used a ready-made build)
-
-Wine-Mono 11.1.0
-
-Wine-Gecko 2.47.4
-
-Flags used during compilation: -03 -march=x86-64-v2, Polly flags.
-
-I didn't use Polly when compiling DXVK/VKD3D, but I used LTO.
+This provides a fresher and faster runtime code structure. While traditional versions use basic optimization levels like GCC and -O2, Wine-Edge, as the name suggests, represents the most advanced level.
